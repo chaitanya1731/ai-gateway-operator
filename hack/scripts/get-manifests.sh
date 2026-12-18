@@ -176,8 +176,8 @@ fetch_component() {
 
 declare -A COMPONENTS=(
     [batchgateway]="llm-d-batch-gateway-operator|config|main@068034df4afe11aac393d46fc7ffc48929bac190|rhoai-3.7-ea.1@af0b66a47742f333d484874e0bd4d0a55eab2075"
-    [maascontroller]="models-as-a-service|deployment/base/maas-controller|stable@20bfa85b99799bb7be65c20a62109d0dbfee0eb2|rhoai-3.6@9a990882663264862627fbadabde54d837762ac2"
-    [aigatewaycontroller]="ai-gateway-controller|config/self|stable@d4224ee0b55ce47c4c05ea5e7fa5be605fda70d7|rhoai-3.6@71c105dfa25ba510aeb378e88159560eaf9d136d"
+    [maascontroller]="models-as-a-service|deployment/base/maas-controller|stable@20bfa85b99799bb7be65c20a62109d0dbfee0eb2|rhoai-3.7@78a4deff95008dd0354b52424c3340669e87b608"
+    [aigatewaycontroller]="ai-gateway-controller|config/self|stable@d4224ee0b55ce47c4c05ea5e7fa5be605fda70d7|rhoai-3.7@0291d3a97dc1c08f81f540f1bcdba8ab09f54675"
     [aigrid]="praxis-ai-grid-operator|deploy|main@674d3a5ff9204be4921044c5b95c593ef699565f|rhoai-3.6@c863e173049a921160843237b6b03818eaa12b1b"
 )
 
